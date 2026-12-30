@@ -1,0 +1,6 @@
+[
+  "data/tests/test_database.py::test_database_operations",
+  "data/tests/test_scenarios.py::test_build_scenarios",
+  "data/tests/test_scoring.py::test_score_is_zero",
+  "data/tests/test_scoring.py::test_score_scenario"
+]
